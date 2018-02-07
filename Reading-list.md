@@ -6,5 +6,6 @@
 - Antifragile
 - The Black Swan: The Impact of the Highly Improbable
 
-*Blogs/courses*
+*Blogs/courses/videos/...*
 - https://towardsdatascience.com/how-to-learn-deep-learning-in-6-months-e45e40ef7d48
+- https://www.youtube.com/GoogleTechTalks
