@@ -1,0 +1,5 @@
+- Algorithms to live by
+- Python Cookbook
+- Code: The Hidden Language of Computer Hardware and Software
+- Antifragile
+- The Black Swan: The Impact of the Highly Improbable
