@@ -1,5 +1,6 @@
 *Books*
 - Algorithms to live by
+- Introduction to Algorithms
 - Python Cookbook
 - Code: The Hidden Language of Computer Hardware and Software
 - Antifragile
