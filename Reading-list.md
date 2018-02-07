@@ -1,0 +1,9 @@
+*Books*
+- Algorithms to live by
+- Python Cookbook
+- Code: The Hidden Language of Computer Hardware and Software
+- Antifragile
+- The Black Swan: The Impact of the Highly Improbable
+
+*Blogs/courses*
+- https://towardsdatascience.com/how-to-learn-deep-learning-in-6-months-e45e40ef7d48
